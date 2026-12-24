@@ -10,7 +10,8 @@ This repository contains the duplicate groups, splits, code and logs of our stud
 - **Random splits leak.** In the random 80/20 splits of the U-KAN protocol, 28 to 34 % of the validation images have a duplicate in training. U-KAN scores 7.97 IoU points higher on those images (p = 2.3e-5).
 - **The released `--no_kan` switch has no effect.** The constructor never passes it to the KAN blocks, so it trains the full KAN model. The fix is marked `[PATCH no_kan]` in `kaggle/runner_template.py`.
 - **On leakage-free splits, KAN is not significantly better than MLP.** The difference is 1.3 to 1.8 IoU points (p = 0.10 to 0.11), and the MLP variant has 2.3 times fewer parameters.
-- **Ultrasound-specific augmentation helps.** Per-image IoU rises by 2.5 points at the best-validation checkpoint (p = 4e-4) and by 4.6 at the last epoch.
+- **Ultrasound-specific augmentation raises per-image IoU.** The gain is 2.5 points at the best-validation checkpoint (p = 4e-4) and 4.6 at the last epoch. On the batch-pooled IoU of the official code it is only 0.5 points at the best-validation checkpoint, and negative for two of the three seeds.
+- **The conclusions hold when repeated and duplicate test images are grouped.** The 390 test cases are 316 unique images in 240 duplicate groups; see `results_clean/grouped_tests.csv`.
 
 Test results on leakage-free splits, mean ± SD over three seeds:
 
@@ -62,6 +63,7 @@ kaggle kernels push -p kaggle/kernels/ukan-gap-clean-a
 
 # 4. Tables, paired tests and figures from the logs
 python code/analyze_clean_runs.py --runs logs/clean_split_runs --out results_clean
+python code/grouped_tests.py --runs logs/clean_split_runs --pairs results/candidate_pairs.csv --out results_clean/grouped_tests.csv
 ```
 
 `code/train.py` is a modified copy of `Seg_UKAN/train.py` from the official U-KAN repository (commit `b20bf63`). Every change is marked `[PATCH ...]`. The Kaggle runner downloads the rest of the official code.

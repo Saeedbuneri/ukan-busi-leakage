@@ -1,0 +1,7 @@
+comparison,checkpoint,n pairs,n unique images,n groups,mean diff IoU (points),CI low,CI high,p image-level,p group-level
+ukan - mlp_kanlr,model,390,316,240,1.31,-0.44,3.12,0.1,0.185
+ukan - mlp_kanlr,model_last,390,316,240,-0.74,-3.18,1.6,0.538,0.761
+ukan - mlp_lr1e4,model,390,316,240,1.75,-0.15,3.79,0.11,0.219
+ukan - mlp_lr1e4,model_last,390,316,240,-0.64,-2.76,1.36,0.781,0.771
+ukan_strong - ukan,model,390,316,240,2.52,0.42,4.82,0.000429,0.000744
+ukan_strong - ukan,model_last,390,316,240,4.64,3.0,6.46,9.58e-13,4.78e-10
