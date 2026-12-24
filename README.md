@@ -39,6 +39,12 @@ Test results on leakage-free splits, mean ± SD over three seeds:
 
 The images are not included. Download [BUSI from Kaggle](https://www.kaggle.com/datasets/aryashah2k/breast-ultrasound-images-dataset) and unpack `Dataset_BUSI_with_GT`. Our splits refer to its file names, for example `benign (1)`.
 
+## Kaggle
+
+- [ukan-gap-clean-a](https://www.kaggle.com/code/msaeedbuneri/ukan-gap-clean-a) and [ukan-gap-clean-b](https://www.kaggle.com/code/msaeedbuneri/ukan-gap-clean-b): the 12 training runs. The trained models are in the notebook outputs.
+- [ukan-gap-inference-timing](https://www.kaggle.com/code/msaeedbuneri/ukan-gap-inference-timing): inference time on an idle T4 GPU.
+- [Dataset with the splits and duplicate groups](https://www.kaggle.com/datasets/msaeedbuneri/ukan-busi-leakage-free-splits).
+
 ## Reproduce
 
 ```bash
