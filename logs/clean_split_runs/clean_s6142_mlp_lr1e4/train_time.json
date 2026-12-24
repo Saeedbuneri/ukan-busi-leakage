@@ -1,0 +1,9 @@
+{
+  "epochs_logged": 190,
+  "sum_epoch_seconds": 6901.1,
+  "mean_epoch_seconds": 36.32,
+  "device": "Tesla T4",
+  "aug": "base",
+  "drop_rate": 0.0,
+  "drop_path_rate": 0.0
+}

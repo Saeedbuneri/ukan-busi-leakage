@@ -1,0 +1,46 @@
+{
+ "epochs": 400,
+ "max_hours_total": 11.0,
+ "min_start_hours": 0.75,
+ "per_gpu": 2,
+ "num_workers": 2,
+ "retries": 2,
+ "runs": [
+  {
+   "name": "clean_s2981_ukan",
+   "seed": 2981,
+   "split": "busi_clean_split_seed2981.json",
+   "extra": "--aug base --early_stopping 50 --es_metric loss --min_epochs 100"
+  },
+  {
+   "name": "clean_s2981_mlp_kanlr",
+   "seed": 2981,
+   "split": "busi_clean_split_seed2981.json",
+   "extra": "--aug base --no_kan --early_stopping 50 --es_metric loss --min_epochs 100"
+  },
+  {
+   "name": "clean_s2981_mlp_lr1e4",
+   "seed": 2981,
+   "split": "busi_clean_split_seed2981.json",
+   "extra": "--aug base --no_kan --kan_lr 1e-4 --early_stopping 50 --es_metric loss --min_epochs 100"
+  },
+  {
+   "name": "clean_s2981_ukan_strong",
+   "seed": 2981,
+   "split": "busi_clean_split_seed2981.json",
+   "extra": "--aug strong --early_stopping 50 --es_metric loss --min_epochs 100"
+  },
+  {
+   "name": "clean_s1187_ukan",
+   "seed": 1187,
+   "split": "busi_clean_split_seed1187.json",
+   "extra": "--aug base --early_stopping 50 --es_metric loss --min_epochs 100"
+  },
+  {
+   "name": "clean_s1187_mlp_kanlr",
+   "seed": 1187,
+   "split": "busi_clean_split_seed1187.json",
+   "extra": "--aug base --no_kan --early_stopping 50 --es_metric loss --min_epochs 100"
+  }
+ ]
+}

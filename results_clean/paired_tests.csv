@@ -1,0 +1,7 @@
+comparison,checkpoint,n images,seeds,mean diff IoU (points),per-seed diffs,images better / worse,Wilcoxon p (two-sided)
+ukan - mlp_kanlr,model,390,3,1.31,"2981: +3.38, 6142: +1.95, 1187: -1.38",200 / 172,0.1
+ukan - mlp_kanlr,model_last,390,3,-0.74,"2981: -1.36, 6142: +1.57, 1187: -2.43",182 / 186,0.538
+ukan - mlp_lr1e4,model,390,3,1.75,"2981: +3.30, 6142: +0.76, 1187: +1.19",199 / 169,0.11
+ukan - mlp_lr1e4,model_last,390,3,-0.64,"2981: -1.27, 6142: -0.58, 1187: -0.07",186 / 171,0.781
+ukan_strong - ukan,model,390,3,2.52,"2981: +0.11, 6142: +4.02, 1187: +3.42",217 / 160,0.000429
+ukan_strong - ukan,model_last,390,3,4.64,"2981: +3.35, 6142: +5.55, 1187: +5.03",250 / 123,9.58e-13

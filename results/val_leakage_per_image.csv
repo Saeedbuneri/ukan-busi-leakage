@@ -1,0 +1,391 @@
+seed,image_id,leaked,train_partners
+2981,benign (214),True,benign (260);benign (281)
+2981,malignant (28),False,
+2981,benign (155),True,benign (96)
+2981,benign (175),False,
+2981,benign (357),False,
+2981,benign (50),True,benign (136)
+2981,benign (113),False,
+2981,malignant (72),False,
+2981,benign (18),False,
+2981,malignant (205),False,
+2981,malignant (166),False,
+2981,benign (79),False,
+2981,benign (390),False,
+2981,malignant (5),True,malignant (3);malignant (4);malignant (6);malignant (7);malignant (8);malignant (9)
+2981,malignant (14),True,malignant (114);malignant (123)
+2981,malignant (93),True,benign (399)
+2981,benign (338),False,
+2981,benign (270),True,benign (215)
+2981,benign (15),False,
+2981,benign (81),True,benign (197)
+2981,benign (286),False,
+2981,benign (53),False,
+2981,benign (259),True,benign (229);benign (280)
+2981,benign (253),True,benign (213)
+2981,malignant (164),False,
+2981,benign (223),False,
+2981,benign (134),True,benign (52)
+2981,benign (257),False,
+2981,benign (240),True,benign (255);benign (277)
+2981,malignant (120),False,
+2981,malignant (185),False,
+2981,malignant (159),False,
+2981,benign (129),True,benign (44)
+2981,benign (131),True,benign (42);malignant (51)
+2981,malignant (89),False,
+2981,benign (77),False,
+2981,benign (380),False,
+2981,benign (93),False,
+2981,malignant (106),False,
+2981,benign (157),True,benign (139);benign (99)
+2981,benign (170),False,
+2981,benign (388),False,
+2981,benign (284),True,benign (285)
+2981,benign (264),True,benign (237)
+2981,benign (145),False,
+2981,malignant (150),False,
+2981,benign (82),False,
+2981,benign (376),False,
+2981,benign (374),False,
+2981,benign (20),False,
+2981,benign (247),False,
+2981,malignant (2),False,
+2981,benign (156),True,benign (105)
+2981,benign (69),False,
+2981,benign (347),False,
+2981,benign (152),False,
+2981,benign (353),False,
+2981,benign (292),True,benign (225);benign (293)
+2981,malignant (70),False,
+2981,malignant (60),False,
+2981,malignant (139),False,
+2981,benign (192),False,
+2981,benign (179),False,
+2981,benign (367),False,
+2981,malignant (24),False,
+2981,benign (226),True,benign (263);benign (278)
+2981,malignant (105),False,
+2981,benign (124),False,
+2981,malignant (163),False,
+2981,malignant (119),True,malignant (118)
+2981,benign (245),False,
+2981,benign (230),True,benign (252)
+2981,benign (315),False,
+2981,benign (54),False,
+2981,malignant (175),False,
+2981,benign (27),False,
+2981,benign (299),True,benign (233)
+2981,benign (65),True,benign (139);benign (99)
+2981,benign (127),True,benign (37)
+2981,malignant (95),False,
+2981,benign (31),False,
+2981,malignant (130),False,
+2981,benign (116),True,benign (119);benign (122)
+2981,benign (172),False,
+2981,benign (235),True,benign (294)
+2981,benign (332),False,
+2981,benign (339),False,
+2981,benign (34),False,
+2981,benign (208),True,benign (291)
+2981,malignant (198),False,
+2981,malignant (107),False,
+2981,benign (373),False,
+2981,benign (335),False,
+2981,benign (51),True,benign (133)
+2981,benign (110),True,benign (158)
+2981,benign (265),True,benign (216)
+2981,malignant (30),False,
+2981,benign (128),True,benign (30)
+2981,benign (408),False,
+2981,benign (106),False,
+2981,benign (412),True,benign (400)
+2981,malignant (48),False,
+2981,malignant (204),False,
+2981,benign (29),False,
+2981,benign (324),True,benign (7)
+2981,malignant (116),True,malignant (18)
+2981,benign (267),True,benign (222)
+2981,benign (305),False,
+2981,benign (117),False,
+2981,benign (405),False,
+2981,malignant (98),False,
+2981,malignant (20),False,
+2981,benign (2),True,benign (319)
+2981,benign (118),False,
+2981,benign (246),False,
+2981,malignant (109),True,malignant (13)
+2981,malignant (127),False,
+2981,malignant (158),False,
+2981,malignant (77),True,benign (333)
+2981,malignant (194),False,
+2981,benign (236),False,
+2981,benign (415),True,benign (404)
+2981,benign (358),False,
+2981,malignant (63),False,
+2981,malignant (102),False,
+2981,benign (425),True,benign (17)
+2981,benign (341),False,
+2981,benign (303),True,benign (206)
+2981,benign (431),False,
+2981,benign (323),True,benign (6)
+6142,benign (359),False,
+6142,benign (177),True,benign (35)
+6142,benign (20),False,
+6142,malignant (26),False,
+6142,benign (282),True,benign (204);benign (249)
+6142,benign (300),True,benign (238)
+6142,benign (299),False,
+6142,benign (437),False,
+6142,benign (42),True,benign (131)
+6142,malignant (103),False,
+6142,benign (45),False,
+6142,malignant (95),False,
+6142,malignant (31),False,
+6142,malignant (40),False,
+6142,benign (360),False,
+6142,malignant (120),False,
+6142,benign (398),False,
+6142,benign (136),True,benign (50)
+6142,malignant (154),False,
+6142,malignant (145),True,benign (433)
+6142,benign (73),False,
+6142,benign (154),False,
+6142,benign (274),True,benign (200);benign (290)
+6142,malignant (67),False,
+6142,benign (271),False,
+6142,malignant (113),False,
+6142,benign (182),False,
+6142,benign (66),False,
+6142,benign (352),False,
+6142,benign (337),False,
+6142,benign (248),False,
+6142,benign (93),False,
+6142,malignant (146),False,
+6142,benign (80),False,
+6142,benign (221),False,
+6142,malignant (126),False,
+6142,benign (108),True,benign (61);benign (94)
+6142,benign (233),False,
+6142,benign (87),False,
+6142,malignant (36),False,
+6142,benign (412),False,
+6142,malignant (51),True,benign (131)
+6142,benign (23),False,
+6142,benign (169),False,
+6142,benign (9),True,benign (326)
+6142,benign (255),True,benign (240);benign (277)
+6142,benign (110),True,benign (158)
+6142,benign (399),True,malignant (93)
+6142,benign (400),False,
+6142,malignant (138),False,
+6142,benign (197),True,benign (81)
+6142,benign (346),False,
+6142,malignant (200),False,
+6142,malignant (115),False,
+6142,malignant (201),False,
+6142,benign (142),False,
+6142,benign (328),True,benign (11)
+6142,benign (144),False,
+6142,benign (161),False,
+6142,malignant (78),False,
+6142,benign (224),True,benign (304)
+6142,benign (306),True,benign (228)
+6142,benign (409),False,
+6142,benign (34),False,
+6142,benign (355),False,
+6142,malignant (73),False,
+6142,benign (166),False,
+6142,benign (265),True,benign (216)
+6142,benign (21),False,
+6142,benign (29),False,
+6142,benign (243),False,
+6142,benign (24),False,
+6142,malignant (117),False,
+6142,benign (247),True,benign (236)
+6142,benign (199),False,
+6142,benign (241),True,benign (266);benign (279)
+6142,benign (370),False,
+6142,malignant (23),False,
+6142,malignant (206),False,
+6142,malignant (34),True,malignant (92)
+6142,malignant (198),False,
+6142,benign (357),False,
+6142,benign (297),True,benign (209);benign (275)
+6142,benign (174),False,
+6142,malignant (125),False,
+6142,benign (220),False,
+6142,benign (70),False,
+6142,benign (379),False,
+6142,malignant (70),False,
+6142,malignant (14),True,malignant (114);malignant (123)
+6142,benign (311),False,
+6142,benign (394),False,
+6142,malignant (48),False,
+6142,benign (365),False,
+6142,malignant (136),False,
+6142,malignant (9),True,malignant (3);malignant (4);malignant (5);malignant (6);malignant (7);malignant (8)
+6142,benign (289),True,benign (203);benign (273)
+6142,malignant (196),False,
+6142,benign (147),False,
+6142,benign (295),True,benign (231)
+6142,benign (329),True,benign (12)
+6142,malignant (62),False,
+6142,benign (113),False,
+6142,benign (206),True,benign (303)
+6142,benign (4),True,benign (321)
+6142,malignant (185),False,
+6142,benign (397),False,
+6142,benign (156),True,benign (105)
+6142,benign (114),False,
+6142,benign (124),False,
+6142,benign (19),True,benign (150)
+6142,benign (383),False,
+6142,benign (16),True,benign (151)
+6142,benign (83),False,
+6142,benign (223),True,benign (257)
+6142,benign (49),False,
+6142,benign (126),False,
+6142,benign (380),False,
+6142,benign (434),False,
+6142,malignant (21),False,
+6142,benign (314),False,
+6142,malignant (80),False,
+6142,benign (327),True,benign (10)
+6142,benign (342),False,
+6142,malignant (181),False,
+6142,benign (335),False,
+6142,benign (288),True,benign (242)
+6142,benign (388),False,
+6142,malignant (88),True,malignant (17)
+6142,malignant (150),False,
+1187,benign (2),False,
+1187,benign (320),True,benign (3)
+1187,benign (203),True,benign (273);benign (289)
+1187,malignant (122),False,
+1187,malignant (116),False,
+1187,malignant (174),False,
+1187,malignant (199),False,
+1187,benign (147),False,
+1187,benign (122),True,benign (119)
+1187,benign (253),True,benign (213)
+1187,benign (380),False,
+1187,benign (94),True,benign (61)
+1187,benign (432),False,
+1187,benign (81),True,benign (197)
+1187,malignant (109),False,
+1187,benign (390),False,
+1187,benign (21),False,
+1187,malignant (160),False,
+1187,malignant (18),False,
+1187,benign (80),False,
+1187,malignant (19),False,
+1187,benign (281),True,benign (214);benign (260)
+1187,benign (120),False,
+1187,benign (314),False,
+1187,benign (20),False,
+1187,benign (207),True,benign (256)
+1187,benign (347),False,
+1187,malignant (75),False,
+1187,benign (363),False,
+1187,malignant (49),False,
+1187,benign (66),False,
+1187,malignant (127),False,
+1187,malignant (123),True,malignant (114);malignant (14)
+1187,malignant (147),False,
+1187,malignant (8),True,malignant (3);malignant (4);malignant (5);malignant (6);malignant (9)
+1187,benign (312),True,benign (421)
+1187,benign (322),True,benign (5)
+1187,benign (189),False,
+1187,benign (72),False,
+1187,benign (275),True,benign (209);benign (297)
+1187,malignant (87),False,
+1187,benign (143),False,
+1187,malignant (64),False,
+1187,benign (345),False,
+1187,malignant (186),False,
+1187,benign (241),True,benign (266)
+1187,benign (115),False,
+1187,benign (172),False,
+1187,benign (184),False,
+1187,benign (10),True,benign (327)
+1187,benign (309),True,benign (422)
+1187,malignant (72),False,
+1187,benign (246),False,
+1187,benign (83),False,
+1187,malignant (39),True,malignant (42)
+1187,benign (212),False,
+1187,malignant (132),False,
+1187,benign (53),False,
+1187,malignant (110),True,malignant (12)
+1187,benign (24),False,
+1187,benign (139),True,benign (157);benign (65);benign (99)
+1187,benign (373),False,
+1187,benign (420),False,
+1187,benign (417),False,
+1187,benign (218),True,benign (296)
+1187,malignant (32),False,
+1187,malignant (162),False,
+1187,malignant (135),False,
+1187,malignant (44),False,
+1187,malignant (57),False,
+1187,malignant (164),False,
+1187,benign (308),True,benign (424)
+1187,benign (323),True,benign (6)
+1187,benign (22),False,
+1187,benign (387),False,
+1187,benign (285),True,benign (284)
+1187,benign (217),False,
+1187,benign (250),True,benign (227)
+1187,benign (339),False,
+1187,benign (372),False,
+1187,benign (108),True,benign (61)
+1187,benign (268),False,
+1187,malignant (170),False,
+1187,benign (37),True,benign (127)
+1187,benign (132),True,benign (38)
+1187,benign (301),True,benign (202)
+1187,benign (340),False,
+1187,benign (337),False,
+1187,benign (231),True,benign (295)
+1187,benign (16),True,benign (151)
+1187,benign (150),True,benign (19)
+1187,benign (33),True,benign (130)
+1187,malignant (53),False,
+1187,benign (360),False,
+1187,malignant (16),False,
+1187,benign (315),False,
+1187,malignant (205),False,
+1187,benign (50),True,benign (136)
+1187,benign (423),True,benign (310)
+1187,malignant (2),False,
+1187,malignant (128),False,
+1187,malignant (55),False,
+1187,malignant (166),False,
+1187,benign (211),True,benign (254)
+1187,benign (230),True,benign (252)
+1187,malignant (13),False,
+1187,benign (319),False,
+1187,benign (39),False,
+1187,benign (346),False,
+1187,benign (271),True,benign (220)
+1187,benign (279),True,benign (266)
+1187,benign (59),False,
+1187,malignant (35),False,
+1187,malignant (70),False,
+1187,malignant (176),False,
+1187,malignant (77),True,benign (333)
+1187,malignant (168),False,
+1187,benign (141),False,
+1187,malignant (104),False,
+1187,malignant (92),True,malignant (34)
+1187,benign (63),False,
+1187,malignant (7),True,malignant (3);malignant (4);malignant (5);malignant (6);malignant (9)
+1187,malignant (20),False,
+1187,benign (116),True,benign (119)
+1187,benign (77),False,
+1187,benign (215),True,benign (270)
+1187,malignant (24),False,
+1187,benign (160),False,
+1187,malignant (142),False,
+1187,benign (223),True,benign (257)

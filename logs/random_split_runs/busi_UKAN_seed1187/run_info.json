@@ -1,0 +1,16 @@
+{
+  "dataset": "busi",
+  "seed": 1187,
+  "epochs": 400,
+  "batch_size": 8,
+  "input_size": 256,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "devices_used": [
+    "Tesla T4",
+    "NVIDIA A100-SXM4-80GB",
+    "NVIDIA A100-SXM4-40GB"
+  ],
+  "finished": "2026-11-16T18:32:53",
+  "train_seconds": 10333,
+  "completed": true
+}

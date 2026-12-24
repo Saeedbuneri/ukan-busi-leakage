@@ -1,0 +1,4 @@
+{"id": "msaeedbuneri/ukan-gap-inference-timing", "title": "ukan-gap-inference-timing", "code_file": "ukan-gap-inference-timing.py",
+ "language": "python", "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_tpu": false,
+ "enable_internet": true, "dataset_sources": [], "kernel_sources": [], "competition_sources": [], "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"}

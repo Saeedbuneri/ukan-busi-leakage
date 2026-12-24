@@ -1,0 +1,18 @@
+{
+  "id": "msaeedbuneri/ukan-gap-clean-a",
+  "title": "ukan-gap-clean-a",
+  "code_file": "ukan-gap-clean-a.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "aryashah2k/breast-ultrasound-images-dataset"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

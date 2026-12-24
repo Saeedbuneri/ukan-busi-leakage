@@ -1,0 +1,5 @@
+model.pth {'IoU_valpy': 70.83, 'Dice_valpy': 82.24, 'IoU_per_image': np.float64(70.63), 'Dice_per_image': np.float64(79.34), 'Precision': np.float64(78.86), 'Recall': np.float64(85.31), 'IoU_pooled': 70.06, 'n_iou_below_0.5': 25, 'n_iou_zero': 3}
+model_last.pth {'IoU_valpy': 69.41, 'Dice_valpy': 81.03, 'IoU_per_image': np.float64(71.09), 'Dice_per_image': np.float64(79.26), 'Precision': np.float64(81.34), 'Recall': np.float64(82.03), 'IoU_pooled': 69.4, 'n_iou_below_0.5': 25, 'n_iou_zero': 4}
+
+/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)

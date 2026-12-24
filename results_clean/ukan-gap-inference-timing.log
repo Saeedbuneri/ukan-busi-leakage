@@ -1,0 +1,11 @@
+[{"stream_name":"stderr","time":38.464354,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers\n"}
+,{"stream_name":"stderr","time":38.464395532,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.layers\", FutureWarning)\n"}
+,{"stream_name":"stdout","time":58.465631814,"data":"U-KAN {'params_M': 6.357, 'ms_per_image_mean': 13.48, 'ms_per_image_min': 13.33, 'images_per_s': 74.2}\n"}
+,{"stream_name":"stdout","time":64.275792478,"data":"MLP variant {'params_M': 2.765, 'ms_per_image_mean': 5.47, 'ms_per_image_min': 5.34, 'images_per_s': 182.8}\n"}
+,{"stream_name":"stderr","time":72.500283668,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":72.500315928,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":72.754673612,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":72.754710666,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":73.544638085,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":74.532898335,"data":"[NbConvertApp] Writing 283822 bytes to __results__.html\n"}
+]

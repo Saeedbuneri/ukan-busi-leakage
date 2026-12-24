@@ -1,0 +1,37 @@
+{
+  "run": "clean_s2981_ukan_strong",
+  "no_kan": false,
+  "aug": "strong",
+  "split_file": "busi_clean_split_seed2981.json",
+  "n_test": 130,
+  "epochs_trained": 189,
+  "best_val_epoch": 136,
+  "best_val_iou": 73.89,
+  "train_seconds": 8348.2,
+  "mean_epoch_seconds": 44.17,
+  "params_M": 6.357,
+  "model": {
+    "IoU_valpy": 55.57,
+    "Dice_valpy": 70.49,
+    "IoU_per_image": 61.99,
+    "Dice_per_image": 69.93,
+    "Precision": 73.08,
+    "Recall": 70.98,
+    "IoU_pooled": 54.33,
+    "n_iou_below_0.5": 36,
+    "n_iou_zero": 12
+  },
+  "model_last": {
+    "IoU_valpy": 53.53,
+    "Dice_valpy": 68.64,
+    "IoU_per_image": 62.85,
+    "Dice_per_image": 70.86,
+    "Precision": 72.79,
+    "Recall": 71.88,
+    "IoU_pooled": 53.19,
+    "n_iou_below_0.5": 37,
+    "n_iou_zero": 9
+  },
+  "inference_ms_per_image": 27.18,
+  "gpu": "Tesla T4"
+}

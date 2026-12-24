@@ -1,0 +1,67 @@
+--------------------
+arch: UKAN
+batch_size: 8
+cfg: None
+data_dir: /content/ukan_data
+dataseed: 6142
+dataset: busi
+deep_supervision: False
+early_stopping: -1
+epochs: 400
+factor: 0.1
+gamma: 0.6666666666666666
+input_channels: 3
+input_h: 256
+input_list: [128, 160, 256]
+input_w: 256
+kan_lr: 0.01
+kan_weight_decay: 0.0001
+loss: BCEDiceLoss
+lr: 0.0001
+milestones: 1,2
+min_lr: 1e-05
+momentum: 0.9
+name: busi_UKAN_seed6142
+nesterov: False
+no_kan: False
+num_classes: 1
+num_workers: 8
+optimizer: Adam
+output_dir: /content/drive/MyDrive/UKAN_Assignment/outputs
+patience: 2
+resume: True
+scheduler: CosineAnnealingLR
+weight_decay: 0.0001
+--------------------
+busi_UKAN_seed6142
+IoU: 0.6445
+Dice: 0.7698
+HD95: 6.8670
+/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py:431: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+
+  0%|          | 0/17 [00:00<?, ?it/s]/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py:437: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+/content/U-KAN/Seg_UKAN/val.py:150: DeprecationWarning: 'mode' parameter is deprecated and will be removed in Pillow 13 (2026-10-15)
+  img = Image.fromarray(pred_np, 'L')
+
+  6%|▌         | 1/17 [00:02<00:46,  2.92s/it]
+ 12%|█▏        | 2/17 [00:03<00:21,  1.42s/it]
+ 18%|█▊        | 3/17 [00:03<00:13,  1.06it/s]
+ 24%|██▎       | 4/17 [00:04<00:09,  1.42it/s]
+ 29%|██▉       | 5/17 [00:04<00:07,  1.70it/s]
+ 35%|███▌      | 6/17 [00:04<00:05,  1.96it/s]
+ 41%|████      | 7/17 [00:05<00:04,  2.02it/s]
+ 47%|████▋     | 8/17 [00:05<00:04,  2.06it/s]
+ 53%|█████▎    | 9/17 [00:06<00:03,  2.04it/s]
+ 59%|█████▉    | 10/17 [00:06<00:03,  1.95it/s]
+ 65%|██████▍   | 11/17 [00:07<00:03,  1.98it/s]
+ 71%|███████   | 12/17 [00:07<00:02,  2.00it/s]
+ 76%|███████▋  | 13/17 [00:08<00:01,  2.08it/s]
+ 82%|████████▏ | 14/17 [00:08<00:01,  2.10it/s]
+ 88%|████████▊ | 15/17 [00:09<00:00,  2.12it/s]
+ 94%|█████████▍| 16/17 [00:09<00:00,  1.92it/s]
+100%|██████████| 17/17 [00:10<00:00,  1.99it/s]
+100%|██████████| 17/17 [00:10<00:00,  1.66it/s]

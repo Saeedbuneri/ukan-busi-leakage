@@ -1,0 +1,28 @@
+{
+  "grouping": {
+    "phash_le": 12,
+    "ncc_ge": 0.9,
+    "n_groups": 486,
+    "largest_group": 8
+  },
+  "seeds": {
+    "2981": {
+      "train": 450,
+      "val": 67,
+      "test": 130,
+      "test_malignant": 42
+    },
+    "6142": {
+      "train": 451,
+      "val": 66,
+      "test": 130,
+      "test_malignant": 42
+    },
+    "1187": {
+      "train": 451,
+      "val": 66,
+      "test": 130,
+      "test_malignant": 42
+    }
+  }
+}

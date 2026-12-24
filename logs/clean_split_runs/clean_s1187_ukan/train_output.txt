@@ -1,0 +1,528 @@
+===== session started 2026-12-21T18:20:33.953953 on GPU 0, budget 9.08 h =====
+$ /usr/bin/python3 train.py --dataset busi --data_dir /kaggle/temp/ukan_data --output_dir /kaggle/working/outputs --name clean_s1187_ukan --arch UKAN --epochs 400 --batch_size 8 --dataseed 1187 --num_workers 2 --resume --backup_every 0 --max_hours 9.083 --input_w 256 --input_h 256 --split_file splits/busi_clean_split_seed1187.json --aug base --early_stopping 50 --es_metric loss --min_epochs 100
+/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+--------------------
+name: clean_s1187_ukan
+epochs: 400
+batch_size: 8
+dataseed: 1187
+arch: UKAN
+deep_supervision: False
+input_channels: 3
+num_classes: 1
+input_w: 256
+input_h: 256
+input_list: [128, 160, 256]
+loss: BCEDiceLoss
+dataset: busi
+data_dir: /kaggle/temp/ukan_data
+output_dir: /kaggle/working/outputs
+optimizer: Adam
+lr: 0.0001
+momentum: 0.9
+weight_decay: 0.0001
+nesterov: False
+kan_lr: 0.01
+kan_weight_decay: 0.0001
+scheduler: CosineAnnealingLR
+min_lr: 1e-05
+factor: 0.1
+patience: 2
+milestones: 1,2
+gamma: 0.6666666666666666
+early_stopping: 50
+cfg: None
+num_workers: 2
+no_kan: False
+aug: base
+drop_rate: 0.0
+drop_path_rate: 0.0
+resume: True
+backup_every: 0
+keep_backups: 2
+split_file: splits/busi_clean_split_seed1187.json
+max_hours: 9.083
+es_metric: loss
+min_epochs: 100
+--------------------
+[RESUME] No checkpoint found; starting from epoch 0.
+[SPLIT] splits/busi_clean_split_seed1187.json: train 451 / val 66 / test 130 (test not used here)
+Epoch [0/400]
+loss 1.0939 - iou 0.2574 - val_loss 1.1888 - val_iou 0.1829
+=> saved best model
+IoU: 0.1829
+Dice: 0.3049
+Epoch [1/400]
+loss 1.0167 - iou 0.3629 - val_loss 1.0265 - val_iou 0.3049
+=> saved best model
+IoU: 0.3049
+Dice: 0.4645
+Epoch [2/400]
+loss 0.9828 - iou 0.3983 - val_loss 1.0370 - val_iou 0.2885
+Epoch [3/400]
+loss 0.9558 - iou 0.4408 - val_loss 0.9588 - val_iou 0.3764
+=> saved best model
+IoU: 0.3764
+Dice: 0.5452
+Epoch [4/400]
+loss 0.9429 - iou 0.4472 - val_loss 0.9243 - val_iou 0.5141
+=> saved best model
+IoU: 0.5141
+Dice: 0.6772
+Epoch [5/400]
+loss 0.9245 - iou 0.4741 - val_loss 0.9427 - val_iou 0.3717
+Epoch [6/400]
+loss 0.9123 - iou 0.4728 - val_loss 0.9079 - val_iou 0.4065
+Epoch [7/400]
+loss 0.8977 - iou 0.4895 - val_loss 1.0792 - val_iou 0.2396
+Epoch [8/400]
+loss 0.8831 - iou 0.5052 - val_loss 0.9054 - val_iou 0.4183
+Epoch [9/400]
+loss 0.8753 - iou 0.5064 - val_loss 0.9063 - val_iou 0.4167
+Epoch [10/400]
+loss 0.8569 - iou 0.5341 - val_loss 0.8772 - val_iou 0.4480
+Epoch [11/400]
+loss 0.8486 - iou 0.5286 - val_loss 0.8786 - val_iou 0.4584
+Epoch [12/400]
+loss 0.8392 - iou 0.5326 - val_loss 0.9779 - val_iou 0.3109
+Epoch [13/400]
+loss 0.8344 - iou 0.5215 - val_loss 0.8244 - val_iou 0.5052
+Epoch [14/400]
+loss 0.8179 - iou 0.5524 - val_loss 0.8396 - val_iou 0.5168
+=> saved best model
+IoU: 0.5168
+Dice: 0.6776
+Epoch [15/400]
+loss 0.8107 - iou 0.5385 - val_loss 0.8147 - val_iou 0.5045
+Epoch [16/400]
+loss 0.7995 - iou 0.5482 - val_loss 0.8139 - val_iou 0.4820
+Epoch [17/400]
+loss 0.7876 - iou 0.5620 - val_loss 0.7710 - val_iou 0.5055
+Epoch [18/400]
+loss 0.7797 - iou 0.5554 - val_loss 0.7588 - val_iou 0.5760
+=> saved best model
+IoU: 0.5760
+Dice: 0.7277
+Epoch [19/400]
+loss 0.7681 - iou 0.5629 - val_loss 0.8051 - val_iou 0.4355
+Epoch [20/400]
+loss 0.7441 - iou 0.5869 - val_loss 0.8990 - val_iou 0.3393
+Epoch [21/400]
+loss 0.7431 - iou 0.5710 - val_loss 0.7774 - val_iou 0.5171
+Epoch [22/400]
+loss 0.7320 - iou 0.5719 - val_loss 0.7745 - val_iou 0.5020
+Epoch [23/400]
+loss 0.7115 - iou 0.5860 - val_loss 0.7830 - val_iou 0.4624
+Epoch [24/400]
+loss 0.7085 - iou 0.5811 - val_loss 0.7290 - val_iou 0.5067
+Epoch [25/400]
+loss 0.6964 - iou 0.5845 - val_loss 0.7262 - val_iou 0.4934
+Epoch [26/400]
+loss 0.6846 - iou 0.5777 - val_loss 0.6905 - val_iou 0.5812
+=> saved best model
+IoU: 0.5812
+Dice: 0.7302
+Epoch [27/400]
+loss 0.6715 - iou 0.5884 - val_loss 0.6899 - val_iou 0.5586
+Epoch [28/400]
+loss 0.6545 - iou 0.6194 - val_loss 0.6952 - val_iou 0.5057
+Epoch [29/400]
+loss 0.6470 - iou 0.6123 - val_loss 0.6314 - val_iou 0.5907
+=> saved best model
+IoU: 0.5907
+Dice: 0.7395
+Epoch [30/400]
+loss 0.6573 - iou 0.5666 - val_loss 0.6304 - val_iou 0.5857
+Epoch [31/400]
+loss 0.6388 - iou 0.6005 - val_loss 0.6655 - val_iou 0.5681
+Epoch [32/400]
+loss 0.6209 - iou 0.6111 - val_loss 0.6664 - val_iou 0.5371
+Epoch [33/400]
+loss 0.6205 - iou 0.5916 - val_loss 0.6107 - val_iou 0.5963
+=> saved best model
+IoU: 0.5963
+Dice: 0.7411
+Epoch [34/400]
+loss 0.6045 - iou 0.6003 - val_loss 0.6355 - val_iou 0.5524
+Epoch [35/400]
+loss 0.5872 - iou 0.6221 - val_loss 0.6451 - val_iou 0.5545
+Epoch [36/400]
+loss 0.5794 - iou 0.6295 - val_loss 0.5764 - val_iou 0.5937
+Epoch [37/400]
+loss 0.5601 - iou 0.6430 - val_loss 0.5617 - val_iou 0.6163
+=> saved best model
+IoU: 0.6163
+Dice: 0.7559
+Epoch [38/400]
+loss 0.5525 - iou 0.6377 - val_loss 0.5668 - val_iou 0.5786
+Epoch [39/400]
+loss 0.5534 - iou 0.6271 - val_loss 0.6744 - val_iou 0.4681
+Epoch [40/400]
+loss 0.5353 - iou 0.6472 - val_loss 0.5862 - val_iou 0.5814
+Epoch [41/400]
+loss 0.5324 - iou 0.6133 - val_loss 0.6069 - val_iou 0.5347
+Epoch [42/400]
+loss 0.5335 - iou 0.6122 - val_loss 0.6170 - val_iou 0.5207
+Epoch [43/400]
+loss 0.5240 - iou 0.6205 - val_loss 0.5693 - val_iou 0.5536
+Epoch [44/400]
+loss 0.4901 - iou 0.6570 - val_loss 0.5304 - val_iou 0.6087
+Epoch [45/400]
+loss 0.4967 - iou 0.6337 - val_loss 0.5386 - val_iou 0.5895
+Epoch [46/400]
+loss 0.4739 - iou 0.6444 - val_loss 0.4768 - val_iou 0.6466
+=> saved best model
+IoU: 0.6466
+Dice: 0.7793
+Epoch [47/400]
+loss 0.4600 - iou 0.6627 - val_loss 0.5340 - val_iou 0.6158
+Epoch [48/400]
+loss 0.4645 - iou 0.6430 - val_loss 0.5354 - val_iou 0.5910
+Epoch [49/400]
+loss 0.4607 - iou 0.6542 - val_loss 0.5360 - val_iou 0.5619
+Epoch [50/400]
+loss 0.4514 - iou 0.6463 - val_loss 0.4899 - val_iou 0.5986
+Epoch [51/400]
+loss 0.4322 - iou 0.6678 - val_loss 0.4716 - val_iou 0.5979
+Epoch [52/400]
+loss 0.4338 - iou 0.6633 - val_loss 0.4943 - val_iou 0.5657
+Epoch [53/400]
+loss 0.4291 - iou 0.6490 - val_loss 0.5274 - val_iou 0.5857
+Epoch [54/400]
+loss 0.4094 - iou 0.6728 - val_loss 0.4719 - val_iou 0.6244
+Epoch [55/400]
+loss 0.4037 - iou 0.6664 - val_loss 0.4593 - val_iou 0.6125
+Epoch [56/400]
+loss 0.4011 - iou 0.6676 - val_loss 0.4794 - val_iou 0.6157
+Epoch [57/400]
+loss 0.3859 - iou 0.6752 - val_loss 0.5421 - val_iou 0.5343
+Epoch [58/400]
+loss 0.3705 - iou 0.6883 - val_loss 0.5009 - val_iou 0.5619
+Epoch [59/400]
+loss 0.3778 - iou 0.6815 - val_loss 0.4496 - val_iou 0.5960
+Epoch [60/400]
+loss 0.3858 - iou 0.6688 - val_loss 0.4376 - val_iou 0.6157
+Epoch [61/400]
+loss 0.3733 - iou 0.6646 - val_loss 0.4437 - val_iou 0.6263
+Epoch [62/400]
+loss 0.3516 - iou 0.6980 - val_loss 0.4472 - val_iou 0.5999
+Epoch [63/400]
+loss 0.3628 - iou 0.6862 - val_loss 0.4463 - val_iou 0.6016
+Epoch [64/400]
+loss 0.3548 - iou 0.6773 - val_loss 0.4379 - val_iou 0.5869
+Epoch [65/400]
+loss 0.3499 - iou 0.6872 - val_loss 0.4226 - val_iou 0.6419
+Epoch [66/400]
+loss 0.3392 - iou 0.6649 - val_loss 0.3714 - val_iou 0.6434
+Epoch [67/400]
+loss 0.3379 - iou 0.6845 - val_loss 0.4375 - val_iou 0.6007
+Epoch [68/400]
+loss 0.3593 - iou 0.6662 - val_loss 0.5281 - val_iou 0.5139
+Epoch [69/400]
+loss 0.3362 - iou 0.6714 - val_loss 0.4254 - val_iou 0.6169
+Epoch [70/400]
+loss 0.3136 - iou 0.7019 - val_loss 0.4353 - val_iou 0.6232
+Epoch [71/400]
+loss 0.3185 - iou 0.6984 - val_loss 0.3739 - val_iou 0.6357
+Epoch [72/400]
+loss 0.3090 - iou 0.7041 - val_loss 0.3825 - val_iou 0.6413
+Epoch [73/400]
+loss 0.3015 - iou 0.7033 - val_loss 0.3871 - val_iou 0.6468
+=> saved best model
+IoU: 0.6468
+Dice: 0.7815
+Epoch [74/400]
+loss 0.2990 - iou 0.7042 - val_loss 0.3969 - val_iou 0.6280
+Epoch [75/400]
+loss 0.2959 - iou 0.7046 - val_loss 0.4684 - val_iou 0.5622
+Epoch [76/400]
+loss 0.3199 - iou 0.6808 - val_loss 0.4287 - val_iou 0.5694
+Epoch [77/400]
+loss 0.3319 - iou 0.6571 - val_loss 0.4358 - val_iou 0.5608
+Epoch [78/400]
+loss 0.2989 - iou 0.7001 - val_loss 0.3916 - val_iou 0.6363
+Epoch [79/400]
+loss 0.2863 - iou 0.7262 - val_loss 0.3516 - val_iou 0.6658
+=> saved best model
+IoU: 0.6658
+Dice: 0.7949
+Epoch [80/400]
+loss 0.2948 - iou 0.6979 - val_loss 0.3704 - val_iou 0.6387
+Epoch [81/400]
+loss 0.2761 - iou 0.7062 - val_loss 0.3544 - val_iou 0.6681
+=> saved best model
+IoU: 0.6681
+Dice: 0.7977
+Epoch [82/400]
+loss 0.2674 - iou 0.7191 - val_loss 0.3903 - val_iou 0.6318
+Epoch [83/400]
+loss 0.2601 - iou 0.7375 - val_loss 0.3480 - val_iou 0.6610
+Epoch [84/400]
+loss 0.2618 - iou 0.7279 - val_loss 0.4486 - val_iou 0.6074
+Epoch [85/400]
+loss 0.2534 - iou 0.7416 - val_loss 0.5175 - val_iou 0.5196
+Epoch [86/400]
+loss 0.2559 - iou 0.7276 - val_loss 0.4244 - val_iou 0.6039
+Epoch [87/400]
+loss 0.2552 - iou 0.7358 - val_loss 0.4203 - val_iou 0.5726
+Epoch [88/400]
+loss 0.2607 - iou 0.7304 - val_loss 0.4133 - val_iou 0.6082
+Epoch [89/400]
+loss 0.2624 - iou 0.7244 - val_loss 0.3975 - val_iou 0.6223
+Epoch [90/400]
+loss 0.2489 - iou 0.7371 - val_loss 0.3623 - val_iou 0.6454
+Epoch [91/400]
+loss 0.2513 - iou 0.7292 - val_loss 0.3813 - val_iou 0.6365
+Epoch [92/400]
+loss 0.2347 - iou 0.7446 - val_loss 0.3557 - val_iou 0.6514
+Epoch [93/400]
+loss 0.2564 - iou 0.7272 - val_loss 0.3371 - val_iou 0.6629
+Epoch [94/400]
+loss 0.2431 - iou 0.7398 - val_loss 0.4314 - val_iou 0.5685
+Epoch [95/400]
+loss 0.2319 - iou 0.7389 - val_loss 0.3786 - val_iou 0.6192
+Epoch [96/400]
+loss 0.2422 - iou 0.7438 - val_loss 0.3769 - val_iou 0.6428
+Epoch [97/400]
+loss 0.2269 - iou 0.7483 - val_loss 0.3526 - val_iou 0.6517
+Epoch [98/400]
+loss 0.2329 - iou 0.7519 - val_loss 0.4033 - val_iou 0.6222
+Epoch [99/400]
+loss 0.2265 - iou 0.7377 - val_loss 0.4000 - val_iou 0.6135
+Epoch [100/400]
+loss 0.2460 - iou 0.7404 - val_loss 0.4376 - val_iou 0.5703
+Epoch [101/400]
+loss 0.2407 - iou 0.7302 - val_loss 0.3540 - val_iou 0.6404
+Epoch [102/400]
+loss 0.2116 - iou 0.7679 - val_loss 0.3377 - val_iou 0.6630
+Epoch [103/400]
+loss 0.2335 - iou 0.7433 - val_loss 0.3626 - val_iou 0.6287
+Epoch [104/400]
+loss 0.2450 - iou 0.7164 - val_loss 0.3890 - val_iou 0.6316
+Epoch [105/400]
+loss 0.2169 - iou 0.7638 - val_loss 0.4155 - val_iou 0.5924
+Epoch [106/400]
+loss 0.2146 - iou 0.7609 - val_loss 0.3716 - val_iou 0.6574
+Epoch [107/400]
+loss 0.2219 - iou 0.7559 - val_loss 0.3872 - val_iou 0.6163
+Epoch [108/400]
+loss 0.2212 - iou 0.7511 - val_loss 0.3384 - val_iou 0.6594
+Epoch [109/400]
+loss 0.2219 - iou 0.7483 - val_loss 0.3496 - val_iou 0.6587
+Epoch [110/400]
+loss 0.2108 - iou 0.7543 - val_loss 0.3771 - val_iou 0.6308
+Epoch [111/400]
+loss 0.2056 - iou 0.7708 - val_loss 1.0264 - val_iou 0.2533
+Epoch [112/400]
+loss 0.2178 - iou 0.7474 - val_loss 0.4649 - val_iou 0.5698
+Epoch [113/400]
+loss 0.2158 - iou 0.7539 - val_loss 0.3642 - val_iou 0.6060
+Epoch [114/400]
+loss 0.2281 - iou 0.7400 - val_loss 0.4322 - val_iou 0.5887
+Epoch [115/400]
+loss 0.2358 - iou 0.7351 - val_loss 0.5455 - val_iou 0.4622
+Epoch [116/400]
+loss 0.2177 - iou 0.7529 - val_loss 0.3610 - val_iou 0.6376
+Epoch [117/400]
+loss 0.2068 - iou 0.7716 - val_loss 0.3665 - val_iou 0.6495
+Epoch [118/400]
+loss 0.2146 - iou 0.7573 - val_loss 0.3183 - val_iou 0.6775
+=> saved best model
+IoU: 0.6775
+Dice: 0.8048
+Epoch [119/400]
+loss 0.2131 - iou 0.7546 - val_loss 0.4307 - val_iou 0.5755
+Epoch [120/400]
+loss 0.2130 - iou 0.7620 - val_loss 0.3926 - val_iou 0.6117
+Epoch [121/400]
+loss 0.2063 - iou 0.7535 - val_loss 0.3310 - val_iou 0.6587
+Epoch [122/400]
+loss 0.2049 - iou 0.7624 - val_loss 0.3961 - val_iou 0.6149
+Epoch [123/400]
+loss 0.2049 - iou 0.7530 - val_loss 0.3547 - val_iou 0.6542
+Epoch [124/400]
+loss 0.2040 - iou 0.7616 - val_loss 0.3317 - val_iou 0.6474
+Epoch [125/400]
+loss 0.2046 - iou 0.7569 - val_loss 0.3606 - val_iou 0.6434
+Epoch [126/400]
+loss 0.2148 - iou 0.7669 - val_loss 0.3625 - val_iou 0.6247
+Epoch [127/400]
+loss 0.2117 - iou 0.7617 - val_loss 0.3251 - val_iou 0.6636
+Epoch [128/400]
+loss 0.1995 - iou 0.7698 - val_loss 0.3341 - val_iou 0.6683
+Epoch [129/400]
+loss 0.2071 - iou 0.7506 - val_loss 0.3169 - val_iou 0.6635
+Epoch [130/400]
+loss 0.2106 - iou 0.7596 - val_loss 0.3751 - val_iou 0.6310
+Epoch [131/400]
+loss 0.2007 - iou 0.7583 - val_loss 0.3383 - val_iou 0.6528
+Epoch [132/400]
+loss 0.2027 - iou 0.7473 - val_loss 0.3418 - val_iou 0.6384
+Epoch [133/400]
+loss 0.2088 - iou 0.7593 - val_loss 0.3680 - val_iou 0.6355
+Epoch [134/400]
+loss 0.1883 - iou 0.7759 - val_loss 0.3575 - val_iou 0.6475
+Epoch [135/400]
+loss 0.1857 - iou 0.7788 - val_loss 0.4837 - val_iou 0.5185
+Epoch [136/400]
+loss 0.1886 - iou 0.7805 - val_loss 0.3547 - val_iou 0.6359
+Epoch [137/400]
+loss 0.1815 - iou 0.7819 - val_loss 0.3490 - val_iou 0.6440
+Epoch [138/400]
+loss 0.1908 - iou 0.7655 - val_loss 0.5177 - val_iou 0.4923
+Epoch [139/400]
+loss 0.1650 - iou 0.8083 - val_loss 0.3657 - val_iou 0.6445
+Epoch [140/400]
+loss 0.1754 - iou 0.7993 - val_loss 0.3773 - val_iou 0.6178
+Epoch [141/400]
+loss 0.1821 - iou 0.7827 - val_loss 0.3334 - val_iou 0.6626
+Epoch [142/400]
+loss 0.1880 - iou 0.7784 - val_loss 0.3450 - val_iou 0.6470
+Epoch [143/400]
+loss 0.1874 - iou 0.7870 - val_loss 0.3535 - val_iou 0.6305
+Epoch [144/400]
+loss 0.2050 - iou 0.7576 - val_loss 0.3716 - val_iou 0.6520
+Epoch [145/400]
+loss 0.1711 - iou 0.8007 - val_loss 0.3914 - val_iou 0.6209
+Epoch [146/400]
+loss 0.1717 - iou 0.7981 - val_loss 0.3469 - val_iou 0.6320
+Epoch [147/400]
+loss 0.1779 - iou 0.7904 - val_loss 0.3640 - val_iou 0.6404
+Epoch [148/400]
+loss 0.1727 - iou 0.7871 - val_loss 0.3214 - val_iou 0.6687
+Epoch [149/400]
+loss 0.1731 - iou 0.7930 - val_loss 0.3356 - val_iou 0.6437
+Epoch [150/400]
+loss 0.1740 - iou 0.7921 - val_loss 0.4387 - val_iou 0.5745
+Epoch [151/400]
+loss 0.1679 - iou 0.7979 - val_loss 0.3638 - val_iou 0.6257
+Epoch [152/400]
+loss 0.1737 - iou 0.7912 - val_loss 0.3661 - val_iou 0.6173
+Epoch [153/400]
+loss 0.1580 - iou 0.8082 - val_loss 0.3603 - val_iou 0.6362
+Epoch [154/400]
+loss 0.1733 - iou 0.7943 - val_loss 0.3657 - val_iou 0.6130
+Epoch [155/400]
+loss 0.1755 - iou 0.7916 - val_loss 0.3623 - val_iou 0.6411
+Epoch [156/400]
+loss 0.1674 - iou 0.8023 - val_loss 0.3745 - val_iou 0.6186
+Epoch [157/400]
+loss 0.1690 - iou 0.7950 - val_loss 0.3119 - val_iou 0.6582
+Epoch [158/400]
+loss 0.1660 - iou 0.7986 - val_loss 0.3600 - val_iou 0.6504
+Epoch [159/400]
+loss 0.1596 - iou 0.8044 - val_loss 0.3616 - val_iou 0.6300
+Epoch [160/400]
+loss 0.1706 - iou 0.7950 - val_loss 0.3527 - val_iou 0.6374
+Epoch [161/400]
+loss 0.1578 - iou 0.8114 - val_loss 0.3478 - val_iou 0.6286
+Epoch [162/400]
+loss 0.1748 - iou 0.7915 - val_loss 0.3348 - val_iou 0.6419
+Epoch [163/400]
+loss 0.1793 - iou 0.7816 - val_loss 0.3392 - val_iou 0.6452
+Epoch [164/400]
+loss 0.1779 - iou 0.7841 - val_loss 0.3358 - val_iou 0.6337
+Epoch [165/400]
+loss 0.1664 - iou 0.7902 - val_loss 0.3007 - val_iou 0.6636
+Epoch [166/400]
+loss 0.1759 - iou 0.7921 - val_loss 0.4209 - val_iou 0.5917
+Epoch [167/400]
+loss 0.1638 - iou 0.8035 - val_loss 0.4394 - val_iou 0.5489
+Epoch [168/400]
+loss 0.1598 - iou 0.8111 - val_loss 0.3989 - val_iou 0.5923
+Epoch [169/400]
+loss 0.1641 - iou 0.7960 - val_loss 0.3642 - val_iou 0.6301
+Epoch [170/400]
+loss 0.1616 - iou 0.7999 - val_loss 0.3317 - val_iou 0.6463
+Epoch [171/400]
+loss 0.1619 - iou 0.7984 - val_loss 0.3472 - val_iou 0.6479
+Epoch [172/400]
+loss 0.1559 - iou 0.8097 - val_loss 0.4368 - val_iou 0.6027
+Epoch [173/400]
+loss 0.1573 - iou 0.8095 - val_loss 0.3382 - val_iou 0.6323
+Epoch [174/400]
+loss 0.1471 - iou 0.8107 - val_loss 0.3233 - val_iou 0.6601
+Epoch [175/400]
+loss 0.1495 - iou 0.8093 - val_loss 0.3408 - val_iou 0.6446
+Epoch [176/400]
+loss 0.1436 - iou 0.8320 - val_loss 0.3325 - val_iou 0.6593
+Epoch [177/400]
+loss 0.1387 - iou 0.8285 - val_loss 0.3219 - val_iou 0.6585
+Epoch [178/400]
+loss 0.1458 - iou 0.8216 - val_loss 0.3301 - val_iou 0.6510
+Epoch [179/400]
+loss 0.1448 - iou 0.8205 - val_loss 0.3462 - val_iou 0.6434
+Epoch [180/400]
+loss 0.1431 - iou 0.8265 - val_loss 0.3673 - val_iou 0.6306
+Epoch [181/400]
+loss 0.1452 - iou 0.8259 - val_loss 0.3200 - val_iou 0.6670
+Epoch [182/400]
+loss 0.1509 - iou 0.8201 - val_loss 0.3303 - val_iou 0.6590
+Epoch [183/400]
+loss 0.1486 - iou 0.8203 - val_loss 0.3341 - val_iou 0.6621
+Epoch [184/400]
+loss 0.1613 - iou 0.8034 - val_loss 0.3402 - val_iou 0.6423
+Epoch [185/400]
+loss 0.1532 - iou 0.8125 - val_loss 0.3263 - val_iou 0.6655
+Epoch [186/400]
+loss 0.1539 - iou 0.8137 - val_loss 0.3634 - val_iou 0.6462
+Epoch [187/400]
+loss 0.1410 - iou 0.8301 - val_loss 0.3617 - val_iou 0.6380
+Epoch [188/400]
+loss 0.1408 - iou 0.8272 - val_loss 0.3584 - val_iou 0.6465
+Epoch [189/400]
+loss 0.1534 - iou 0.8121 - val_loss 0.3493 - val_iou 0.6707
+Epoch [190/400]
+loss 0.1444 - iou 0.8120 - val_loss 0.3366 - val_iou 0.6642
+Epoch [191/400]
+loss 0.1402 - iou 0.8293 - val_loss 0.3446 - val_iou 0.6562
+Epoch [192/400]
+loss 0.1378 - iou 0.8280 - val_loss 0.3663 - val_iou 0.6335
+Epoch [193/400]
+loss 0.1436 - iou 0.8186 - val_loss 0.3626 - val_iou 0.6299
+Epoch [194/400]
+loss 0.1394 - iou 0.8352 - val_loss 0.3666 - val_iou 0.6397
+Epoch [195/400]
+loss 0.1370 - iou 0.8263 - val_loss 0.3579 - val_iou 0.6395
+Epoch [196/400]
+loss 0.1320 - iou 0.8411 - val_loss 0.4583 - val_iou 0.5830
+Epoch [197/400]
+loss 0.1459 - iou 0.8157 - val_loss 0.3703 - val_iou 0.6360
+Epoch [198/400]
+loss 0.1542 - iou 0.8170 - val_loss 0.4199 - val_iou 0.6068
+Epoch [199/400]
+loss 0.1462 - iou 0.8127 - val_loss 0.3216 - val_iou 0.6736
+Epoch [200/400]
+loss 0.1319 - iou 0.8394 - val_loss 0.3237 - val_iou 0.6701
+Epoch [201/400]
+loss 0.1395 - iou 0.8337 - val_loss 0.3677 - val_iou 0.6536
+Epoch [202/400]
+loss 0.1373 - iou 0.8300 - val_loss 0.3693 - val_iou 0.6427
+Epoch [203/400]
+loss 0.1403 - iou 0.8291 - val_loss 0.3070 - val_iou 0.6712
+Epoch [204/400]
+loss 0.1378 - iou 0.8244 - val_loss 0.3392 - val_iou 0.6538
+Epoch [205/400]
+loss 0.1348 - iou 0.8360 - val_loss 0.3872 - val_iou 0.6327
+Epoch [206/400]
+loss 0.1372 - iou 0.8289 - val_loss 0.3675 - val_iou 0.6439
+Epoch [207/400]
+loss 0.1412 - iou 0.8252 - val_loss 0.4025 - val_iou 0.6226
+Epoch [208/400]
+loss 0.1340 - iou 0.8317 - val_loss 0.3587 - val_iou 0.6563
+Epoch [209/400]
+loss 0.1404 - iou 0.8241 - val_loss 0.3602 - val_iou 0.6430
+Epoch [210/400]
+loss 0.1386 - iou 0.8237 - val_loss 0.3524 - val_iou 0.6607
+Epoch [211/400]
+loss 0.1304 - iou 0.8413 - val_loss 0.3566 - val_iou 0.6303
+Epoch [212/400]
+loss 0.1310 - iou 0.8385 - val_loss 0.3533 - val_iou 0.6515
+Epoch [213/400]
+loss 0.1264 - iou 0.8367 - val_loss 0.3982 - val_iou 0.6387
+Epoch [214/400]
+loss 0.1243 - iou 0.8426 - val_loss 0.4041 - val_iou 0.6162
+Epoch [215/400]
+loss 0.1332 - iou 0.8351 - val_loss 0.3925 - val_iou 0.6219
+=> early stopping after epoch 216 (loss, patience 50)
